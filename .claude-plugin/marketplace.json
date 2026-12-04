@@ -1,0 +1,8 @@
+{
+  "name": "genie-erp",
+  "owner": { "name": "Genie ERP", "url": "https://www.genie-erp.com" },
+  "metadata": { "description": "Genie ERP plugins for Claude: AI employees that work in your Genie system." },
+  "plugins": [
+    { "name": "genie", "source": "./", "description": "AI employees that work in your Genie ERP system." }
+  ]
+}
