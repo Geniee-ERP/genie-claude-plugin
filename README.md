@@ -9,8 +9,8 @@ they leave documents as drafts until you say confirm, post or send.
 1. Install the plugin in Claude (claude.ai, Claude desktop or Claude Code). In Claude Code:
    `/plugin install genie-erp --marketplace Geniee-ERP/genie-claude-plugin`
 2. Connect your own Genie system, which your company hosts: in Claude, open Settings → Connectors → Add custom
-   connector, type your Genie system's whole address followed by `/mcp` (for example, if you open Genie at
-   `https://yourcompany.genie-erp.com`, type `https://yourcompany.genie-erp.com/mcp`), then sign in with your Genie account.
+   connector, type your Genie system's whole address (the address you open Genie at, followed by `/mcp`), then sign
+   in with your Genie account.
    The jobs use the Genie connector tools listed below.
 3. Open a department with its command, or just ask in Arabic or English:
    `/hr مين أجازة النهارده؟`, `/accounting who owes us money?`, «اعمل كوبون خصم ١٠٪».
