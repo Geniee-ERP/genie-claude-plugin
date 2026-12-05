@@ -1,7 +1,7 @@
 {
   "name": "genie-erp",
   "displayName": "Genie ERP",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Ready-made jobs for Genie ERP: sales, customer service, marketing, accounting, stock, POS, HR, projects, manufacturing, management and developer work, with a command per department. They work in your own Genie system through the Genie connector, with your own permissions, and leave documents as drafts until you confirm.",
   "author": { "name": "Genie ERP", "url": "https://www.genie-erp.com" },
   "homepage": "https://www.genie-erp.com",

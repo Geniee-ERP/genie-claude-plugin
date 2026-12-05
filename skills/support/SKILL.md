@@ -1,6 +1,6 @@
 ---
 name: support
-description: "The Customer service department (خدمة العملاء), command /support: customer chats, tickets, appointments, broadcasts, complaints. Use when the user types /support or asks the Customer service department for help without naming a job."
+description: "The Customer service department (خدمة العملاء), command /support: customer chats, tickets, appointments, complaints. Use when the user types /support or asks the Customer service department for help without naming a job."
 ---
 
 # Customer service · خدمة العملاء
@@ -21,5 +21,4 @@ jobs, do them one after the other. If it belongs to another department, say whic
 | `inbox-agent` | Customer inbox agent | for customer chats on WhatsApp, Messenger, Instagram or TikTok |
 | `support-agent` | Support ticket agent | for helpdesk tickets |
 | `appointment-coordinator` | Appointment coordinator | to book, move or cancel appointments and to check free times |
-| `broadcast-sender` | WhatsApp broadcast sender | to send a WhatsApp template to many people |
 | `complaint-analyst` | Complaint analyst | to find what customers complain about across chats and tickets |
