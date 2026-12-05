@@ -1,6 +1,6 @@
 # Genie Office for Claude
 
-AI employees for [Genie ERP](https://www.genie-erp.com): a sales follow-up rep, an accountant, a media buyer, a
+Ready-made jobs for [Genie ERP](https://www.genie-erp.com): a sales follow-up rep, an accountant, a media buyer, a
 warehouse keeper, a Genie developer and many more. Each one is a Claude skill with a job, a routine and a report.
 They work inside **your own Genie system** through the Genie connector, with your own account and permissions, and
 they leave documents as drafts until you say confirm, post or send.

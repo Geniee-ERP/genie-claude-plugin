@@ -1,11 +1,16 @@
 {
   "name": "genie-erp",
+  "displayName": "Genie ERP",
   "version": "0.1.0",
-  "description": "AI employees for Genie ERP: sales, customer service, marketing, finance, operations, HR, manufacturing, management, developers and industry packs. Each employee works in your Genie system through the Genie connector, with your own permissions.",
+  "description": "Ready-made jobs for Genie ERP: sales, customer service, marketing, accounting, stock, POS, HR, projects, manufacturing, management and developer work, with a command per department. They work in your own Genie system through the Genie connector, with your own permissions, and leave documents as drafts until you confirm.",
   "author": { "name": "Genie ERP", "url": "https://www.genie-erp.com" },
   "homepage": "https://www.genie-erp.com",
+  "repository": "https://github.com/Geniee-ERP/genie-claude-plugin",
+  "documentationUrl": "https://github.com/Geniee-ERP/genie-claude-plugin#readme",
+  "supportUrl": "https://www.genie-erp.com/contact",
   "privacyPolicyUrl": "https://www.genie-erp.com/privacy",
+  "termsOfServiceUrl": "https://www.genie-erp.com/terms",
   "license": "MIT",
-  "icon":".claude-plugin/icon.png",
+  "icon": ".claude-plugin/icon.png",
   "keywords": ["erp", "crm", "genie", "whatsapp", "accounting", "arabic"]
 }
