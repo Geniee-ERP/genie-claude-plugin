@@ -1,5 +1,5 @@
 {
-  "name": "genie",
+  "name": "genie-erp",
   "version": "0.1.0",
   "description": "AI employees for Genie ERP: sales, customer service, marketing, finance, operations, HR, manufacturing, management, developers and industry packs. Each employee works in your Genie system through the Genie connector, with your own permissions.",
   "author": { "name": "Genie ERP", "url": "https://www.genie-erp.com" },

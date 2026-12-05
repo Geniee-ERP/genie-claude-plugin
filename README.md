@@ -7,7 +7,7 @@ they leave documents as drafts until you say confirm, post or send.
 
 ## Setup
 1. Install the plugin in Claude (claude.ai, Claude desktop or Claude Code). In Claude Code:
-   `/plugin install genie --marketplace Geniee-ERP/genie-claude-plugin`
+   `/plugin install genie-erp --marketplace Geniee-ERP/genie-claude-plugin`
 2. Connect your Genie system: Claude Settings → Connectors → add `https://<your-genie-domain>/mcp` and sign in with
    your Genie account. In Claude Code: `claude mcp add --transport http genie https://<your-genie-domain>/mcp`.
 3. Open a department with its command, or just ask in Arabic or English:
