@@ -45,11 +45,16 @@ your Genie account; every tool runs with your own Genie permissions). Its tools:
   `install_app`, `uninstall_app`, `read_server_logs`
 - Memory and reminders: `remember`, `recall`, `forget`, `schedule_task`, `list_scheduled_tasks`, `cancel_scheduled_task`,
   `notify_user`
-- App know-how: `list_skills`, `load_skill`, and `run_skill_read` / `run_skill_action` to run a loaded skill's own tools
-  (the second asks you before anything changes)
+- The connector also offers `list_skills`, `load_skill`, `run_skill_read` and `run_skill_action` (your Genie system's own
+  app guides and tools). The skills in this plugin do not call them or depend on them.
 
 ## How it works
-Claude reads only each skill's one-line description until a job is asked for. It then loads that skill, loads the
-Genie app skills it names (`load_skill`) and does the work with the Genie connector tools.
+Claude reads only each skill's one-line description until a job is asked for. It then reads that skill, which holds
+the whole procedure, and does the work with the Genie connector tools. The skills fetch no instructions from anywhere.
+
+## Examples
+- `/sales which quotations are still waiting for an answer?`
+- `/accounting who owes us money, and how late are they?`
+- `/stock which products are below their minimum? Draft the purchase orders.`
 
 Privacy: https://www.genie-erp.com/privacy

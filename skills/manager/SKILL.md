@@ -1,6 +1,6 @@
 ---
 name: manager
-description: "The Management department (الإدارة), command /manager: daily briefing, KPIs, dashboards, any analysis. Use when the user types /manager or asks the Management department for help without naming a job."
+description: "The Management department (الإدارة), command /manager: daily briefing, KPIs, dashboards, any analysis. Use when the user types /manager or asks Genie's Management department for help without naming a job."
 ---
 
 # Management · الإدارة
@@ -14,7 +14,7 @@ what they need. Do not call any Genie tool yet.
 ## If the user gave a request
 Pick the one job below that fits and follow that skill (`genie-erp:<skill>`) exactly. If the request needs two
 jobs, do them one after the other. If it belongs to another department, say which command fits (for example
-`/accounting`) and do it anyway.
+`/accounting`) and offer to continue with it.
 
 | Skill | Job | Use it for |
 |---|---|---|

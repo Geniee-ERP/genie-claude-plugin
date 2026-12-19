@@ -1,6 +1,6 @@
 ---
 name: pos
-description: "The Point of sale department (نقاط البيع), command /pos: shop and restaurant sales, registers, sessions. Use when the user types /pos or asks the Point of sale department for help without naming a job."
+description: "The Point of sale department (نقاط البيع), command /pos: shop and restaurant sales, registers, sessions. Use when the user types /pos or asks Genie's Point of sale department for help without naming a job."
 ---
 
 # Point of sale · نقاط البيع
@@ -14,7 +14,7 @@ what they need. Do not call any Genie tool yet.
 ## If the user gave a request
 Pick the one job below that fits and follow that skill (`genie-erp:<skill>`) exactly. If the request needs two
 jobs, do them one after the other. If it belongs to another department, say which command fits (for example
-`/accounting`) and do it anyway.
+`/accounting`) and offer to continue with it.
 
 | Skill | Job | Use it for |
 |---|---|---|

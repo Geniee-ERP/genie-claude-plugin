@@ -1,6 +1,6 @@
 ---
 name: support
-description: "The Customer service department (خدمة العملاء), command /support: customer chats, tickets, appointments, complaints. Use when the user types /support or asks the Customer service department for help without naming a job."
+description: "The Customer service department (خدمة العملاء), command /support: customer chats, tickets, appointments, complaints. Use when the user types /support or asks Genie's Customer service department for help without naming a job."
 ---
 
 # Customer service · خدمة العملاء
@@ -14,7 +14,7 @@ what they need. Do not call any Genie tool yet.
 ## If the user gave a request
 Pick the one job below that fits and follow that skill (`genie-erp:<skill>`) exactly. If the request needs two
 jobs, do them one after the other. If it belongs to another department, say which command fits (for example
-`/accounting`) and do it anyway.
+`/accounting`) and offer to continue with it.
 
 | Skill | Job | Use it for |
 |---|---|---|

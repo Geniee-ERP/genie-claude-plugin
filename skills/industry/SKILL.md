@@ -1,6 +1,6 @@
 ---
 name: industry
-description: "The Industry teams department (فرق القطاعات), command /industry: travel agencies, clinics, real estate. Use when the user types /industry or asks the Industry teams department for help without naming a job."
+description: "The Industry teams department (فرق القطاعات), command /industry: travel agencies, clinics, real estate. Use when the user types /industry or asks Genie's Industry teams department for help without naming a job."
 ---
 
 # Industry teams · فرق القطاعات
@@ -14,7 +14,7 @@ what they need. Do not call any Genie tool yet.
 ## If the user gave a request
 Pick the one job below that fits and follow that skill (`genie-erp:<skill>`) exactly. If the request needs two
 jobs, do them one after the other. If it belongs to another department, say which command fits (for example
-`/accounting`) and do it anyway.
+`/accounting`) and offer to continue with it.
 
 | Skill | Job | Use it for |
 |---|---|---|
